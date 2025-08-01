@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="conteiner">
+            <div class="navber">
+                <div class="logo-menu-box">
+                    <div class="logo">VELOMART</div>
+                    <div class="menu-button">
+                        <button id="menu-btn"><img src="./images/menu-3-line.png" alt=""></button>
+                    </div>
+                </div>
+                <nav id="allmenu">
+                    <ul>
+                        <li>HOME</li>
+                        <li>ABOUT</li>
+                        <li>CONTECT</li>
+                        <li><button>Sumbit</button></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script>
+        $(document).ready(()=>{
+            $("#menu-btn").on("click",()=>{
+                $("#allmenu").slideToggle()
+            })
+        })
+    </script>
+</body>
+
+</html>
